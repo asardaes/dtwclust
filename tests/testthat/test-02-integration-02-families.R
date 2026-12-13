@@ -285,8 +285,6 @@ test_that("Operations with tsclustFamily@dist and dtw give expected results", {
     whole_distmat <- family@dist(x, window.size = window.size)
     sub_distmat <- family@dist(x, centroids, window.size = window.size)
     pdist <- family@dist(x, window.size = window.size, pairwise = TRUE)
-    class(pdist) <- NULL
-    class(sub_distmat) <- c("matrix", "array")
 
     expect_equal(pdist, rep(0, length(pdist)), info = "Pairwise",
                  ignore_attr = TRUE)
@@ -333,8 +331,6 @@ test_that("Operations with tsclustFamily@dist and dtw2 give expected results", {
     whole_distmat <- family@dist(x, window.size = window.size)
     sub_distmat <- family@dist(x, centroids, window.size = window.size)
     pdist <- family@dist(x, window.size = window.size, pairwise = TRUE)
-    class(pdist) <- NULL
-    class(sub_distmat) <- c("matrix", "array")
 
     expect_equal(pdist, rep(0, length(pdist)), info = "Pairwise",
                  ignore_attr = TRUE)
