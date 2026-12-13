@@ -1,5 +1,9 @@
 # Changelog
 
+## Version 6.0.1
+* Fix distmat table in shiny app.
+* Update roxygen documentation and tests.
+
 ## Version 6.0.0
 * Update Makevars for ARM version of Windows.
 * Sanitize internal usage of `do.call` to avoid huge backtraces.
