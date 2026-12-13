@@ -1541,7 +1541,7 @@ The user is free to change this afterwards by using the \code{RNGkind} function.
 
 This manuscript summarizes some of the theory behind the algorithms.
 However, the documentation of the different functions and the other vignettes%
-\footnote{\url{https://cran.r-project.org/web/packages/dtwclust/vignettes/}}
+\footnote{\url{https://cran.r-project.org/package=dtwclust/vignettes/}}
 include additional information regarding usability,
 and should also be considered when using the package.
 
