@@ -29,7 +29,7 @@ Package \pkg{clue} is supported, but generics from \pkg{flexclust} are not. See 
 \describe{
 \item{\code{call}}{The function call.}
 
-\item{\code{family}}{An object of class \linkS4class{tsclustFamily}.}
+\item{\code{family}}{An object of class \link[=tsclustFamily-class]{tsclustFamily}.}
 
 \item{\code{control}}{An appropriate control object for \code{\link[=tsclust]{tsclust()}}. See \link{tsclust-controls}.}
 

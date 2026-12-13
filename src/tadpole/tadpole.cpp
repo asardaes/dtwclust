@@ -1,5 +1,3 @@
-#include "R-gateways.h"
-
 #include <algorithm> // std::sort
 #include <atomic> // atomic_int
 #include <cstddef> // std::size_t
@@ -10,6 +8,7 @@
 
 #include <RcppArmadillo.h>
 #include <RcppParallel.h>
+#include "R-gateways.h"
 
 #include "../distances/calculators.h"
 #include "../utils/ParallelWorker.h"

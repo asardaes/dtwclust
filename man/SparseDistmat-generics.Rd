@@ -13,9 +13,9 @@
 \S4method{[}{SparseDistmat,ANY,ANY,ANY}(x, i, j, ..., drop = TRUE)
 }
 \arguments{
-\item{object}{A \linkS4class{SparseDistmat} object.}
+\item{object}{A \link[=SparseDistmat-class]{SparseDistmat} object.}
 
-\item{x}{A \linkS4class{SparseDistmat} object.}
+\item{x}{A \link[=SparseDistmat-class]{SparseDistmat} object.}
 
 \item{i}{Row indices.}
 
@@ -26,7 +26,7 @@
 \item{drop}{Logical to drop dimensions after subsetting.}
 }
 \description{
-Generics with methods for \linkS4class{SparseDistmat}.
+Generics with methods for \link[=SparseDistmat-class]{SparseDistmat}.
 }
 \details{
 Accessing matrix elements with \verb{[]} first calculates the values if necessary.

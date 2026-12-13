@@ -60,14 +60,14 @@
 \item{.Object}{A \code{TSClusters} prototype. You \emph{shouldn't} use this, see Initialize section and the
 examples.}
 
-\item{...}{For \code{initialize}, any valid slots. For \code{plot}, passed to \code{\link[ggplot2:geom_path]{ggplot2::geom_line()}} for
-the plotting of the \emph{cluster centroids}, or to \code{\link[stats:hclust]{stats::plot.hclust()}}; see Plotting section and
+\item{...}{For \code{initialize}, any valid slots. For \code{plot}, passed to \code{\link[ggplot2:geom_line]{ggplot2::geom_line()}} for
+the plotting of the \emph{cluster centroids}, or to \code{\link[stats:plot.hclust]{stats::plot.hclust()}}; see Plotting section and
 the examples. For \code{update}, any supported argument. Otherwise ignored.}
 
 \item{override.family}{Logical. Attempt to substitute the default family with one that conforms
 to the provided elements? See Initialize section.}
 
-\item{object, x}{An object that inherits from \linkS4class{TSClusters} as returned by \code{\link[=tsclust]{tsclust()}}.}
+\item{object, x}{An object that inherits from \link[=TSClusters-class]{TSClusters} as returned by \code{\link[=tsclust]{tsclust()}}.}
 
 \item{evaluate}{Logical. Defaults to \code{TRUE} and evaluates the updated call, which will result in
 a new \code{TSClusters} object. Otherwise, it returns the unevaluated call.}
@@ -100,7 +100,7 @@ note that this is subject to \strong{randomness}.}
 The plot method returns a \code{gg} object (or \code{NULL} for dendrogram plot) invisibly.
 }
 \description{
-Methods associated with \linkS4class{TSClusters} and derived objects.
+Methods associated with \link[=TSClusters-class]{TSClusters} and derived objects.
 }
 \details{
 The \code{update} method takes the original function call, replaces any provided argument and
@@ -154,7 +154,7 @@ the function in \code{object@family@cluster} is used.
 The plot method uses the \code{ggplot2} plotting system (see \code{\link[ggplot2:ggplot]{ggplot2::ggplot()}}).
 
 The default depends on whether a hierarchical method was used or not. In those cases, the
-dendrogram is plotted by default; you can pass any extra parameters to \code{\link[stats:hclust]{stats::plot.hclust()}}
+dendrogram is plotted by default; you can pass any extra parameters to \code{\link[stats:plot.hclust]{stats::plot.hclust()}}
 via the ellipsis (\code{...}).
 
 Otherwise, the function plots the time series of each cluster along with the obtained centroid.
@@ -171,7 +171,7 @@ You can choose what to plot with the \code{type} parameter. Possible options are
 
 In order to enable labels on the (non-dendrogram) plot, you have to select an option that plots
 the series and at least provide an empty list in the \code{labels} argument. This list can contain
-arguments for \code{\link[ggrepel:geom_text_repel]{ggrepel::geom_label_repel()}} and will be passed along. The following are
+arguments for \code{\link[ggrepel:geom_label_repel]{ggrepel::geom_label_repel()}} and will be passed along. The following are
 set by the plot method if they are not provided:
 \itemize{
 \item \code{"mapping"}: set to \link[ggplot2:aes]{aes}(x = t, y = value, label = label)

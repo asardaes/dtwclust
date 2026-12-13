@@ -48,7 +48,7 @@ Suggests:
     knitr,
     rmarkdown,
     testthat
-Date: 2025-09-06
+Date: 2026-12-13
 Authors@R: c(
         person("Alexis", "Sarda-Espinosa", role=c("cre", "aut"), email="alexis.sarda@gmail.com")
     )
@@ -59,7 +59,6 @@ NeedsCompilation: yes
 SystemRequirements: GNU make
 Encoding: UTF-8
 LazyData: TRUE
-RoxygenNote: 7.3.3
 Roxygen: list(markdown = TRUE)
 VignetteBuilder: knitr
 Config/testthat/edition: 3
@@ -109,3 +108,4 @@ Collate:
     'UTILS-utils.R'
     'UTILS-zscore.R'
     'pkg.R'
+Config/roxygen2/version: 8.1.2

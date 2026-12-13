@@ -31,7 +31,7 @@ reciprocal so that maximization can be considered uniformly for the purpose of m
 Its ellipsis (\code{...}) is passed to \code{\link[=cvi]{cvi()}}.
 
 The picking function returns the best configuration if \code{return.objects} is \code{FALSE}, or a list
-with the chosen \linkS4class{TSClusters} object and the corresponding configuration otherwise.
+with the chosen \link[=TSClusters-class]{TSClusters} object and the corresponding configuration otherwise.
 
 Refer to the examples in \code{\link[=compare_clusterings]{compare_clusterings()}}.
 }

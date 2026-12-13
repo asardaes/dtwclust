@@ -1,6 +1,5 @@
-#include "R-gateways.h"
-
 #include <Rcpp.h>
+#include "R-gateways.h"
 
 #include "details.h"
 #include "../utils/SurrogateMatrix.h"

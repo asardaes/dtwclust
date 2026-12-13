@@ -1,6 +1,5 @@
-#include "R-gateways.h"
-
 #include <RcppArmadillo.h>
+#include "R-gateways.h"
 
 #include "../distances/calculators.h"
 #include "distmat.h"

@@ -53,7 +53,7 @@ See \code{\link[=tsclust_args]{tsclust_args()}} and the examples.}
 and give more informative errors messages. Also used internally to avoid repeating checks.}
 }
 \value{
-An object with an appropriate class from \linkS4class{TSClusters}.
+An object with an appropriate class from \link[=TSClusters-class]{TSClusters}.
 
 If \code{control$nrep > 1} and a partitional procedure is used, \code{length(method)} \verb{> 1} and
 hierarchical procedures are used, or \code{length(k)} \code{>} \code{1}, a list of objects is returned.
@@ -160,7 +160,7 @@ vector indicating which \code{series} were chosen as centroids:
 The distance measure to be used with partitional, hierarchical and fuzzy clustering can be
 modified with the \code{distance} parameter. The supported option is to provide a string, which must
 represent a compatible distance registered with \code{proxy}'s \code{\link[proxy:dist]{proxy::dist()}}. Registration is done
-via \code{\link[proxy:registry]{proxy::pr_DB()}}, and extra parameters can be provided in \code{args$dist} (see the examples).
+via \code{\link[proxy:pr_DB]{proxy::pr_DB()}}, and extra parameters can be provided in \code{args$dist} (see the examples).
 
 Note that you are free to create your own distance functions and register them. Optionally, you
 can use one of the following custom implementations (all registered with \code{proxy}):
@@ -215,7 +215,7 @@ generic (see also \link{TSClusters-methods}).
 
 Due to their stochastic nature, partitional clustering is usually repeated several times with
 different random seeds to allow for different starting points. This function uses
-\code{\link[parallel:RngStream]{parallel::nextRNGStream()}} to obtain different seed streams for each repetition, utilizing the
+\code{\link[parallel:nextRNGStream]{parallel::nextRNGStream()}} to obtain different seed streams for each repetition, utilizing the
 \code{seed} parameter (if provided) to initialize it. If more than one repetition is made, the
 streams are returned in an attribute called \code{rng}.
 
@@ -239,12 +239,12 @@ i.e. it uses multi-processing.
 Multi-processing is used in partitional and fuzzy clustering for multiple values of \code{k} and/or
 \code{nrep} (in \code{\link[=partitional_control]{partitional_control()}}). See \code{\link[=TADPole]{TADPole()}} to know how it uses parallelization. For
 cross-distance matrix calculations, the parallelization strategy depends on whether the
-distance is included with \pkg{dtwclust} or not, see the caveats in \linkS4class{tsclustFamily}.
+distance is included with \pkg{dtwclust} or not, see the caveats in \link[=tsclustFamily-class]{tsclustFamily}.
 
 If you register a parallel backend and special packages must be loaded, provide their names in
 the \code{packages} element of \code{control}. Note that "dtwclust" is always loaded in each parallel
 worker, so that doesn't need to be included. Alternatively, you may want to pre-load
-\pkg{dtwclust} in each worker with \code{\link[parallel:clusterApply]{parallel::clusterEvalQ()}}.
+\pkg{dtwclust} in each worker with \code{\link[parallel:clusterEvalQ]{parallel::clusterEvalQ()}}.
 }
 
 \examples{
@@ -434,7 +434,7 @@ Please refer to the package vignette references (which can be loaded by typing
 \code{vignette("dtwclust")}).
 }
 \seealso{
-\linkS4class{TSClusters}, \link{TSClusters-methods}, \linkS4class{tsclustFamily}, \link{tsclust-controls},
+\link[=TSClusters-class]{TSClusters}, \link{TSClusters-methods}, \link[=tsclustFamily-class]{tsclustFamily}, \link{tsclust-controls},
 \code{\link[=compare_clusterings]{compare_clusterings()}}, \code{\link[=interactive_clustering]{interactive_clustering()}}, \code{\link[=ssdtwclust]{ssdtwclust()}}.
 }
 \author{

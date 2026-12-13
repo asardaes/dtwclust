@@ -1,10 +1,9 @@
-#include "R-gateways.h"
-
 #include <cmath> // std::abs
 #include <utility> // std::move
 
 #include <RcppArmadillo.h>
 #include <RcppParallel.h>
+#include "R-gateways.h"
 
 #include "../distances/calculators.h"
 #include "../distances/details.h" // dtw_basi

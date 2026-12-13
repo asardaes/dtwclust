@@ -9,7 +9,7 @@
 \S4method{[}{Distmat,ANY,ANY,ANY}(x, i, j, ..., drop = TRUE)
 }
 \arguments{
-\item{x}{A \linkS4class{Distmat} object.}
+\item{x}{A \link[=Distmat-class]{Distmat} object.}
 
 \item{i}{Row indices.}
 
@@ -20,7 +20,7 @@
 \item{drop}{Logical to drop dimensions after subsetting.}
 }
 \description{
-Generics with methods for \linkS4class{Distmat}.
+Generics with methods for \link[=Distmat-class]{Distmat}.
 }
 \details{
 Accessing matrix elements with \verb{[]} first calculates the values if necessary.

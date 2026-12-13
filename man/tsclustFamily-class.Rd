@@ -54,14 +54,14 @@ what optimizations apply to each one.
 
 For distances \emph{not} included in \pkg{dtwclust}, the computation can be in parallel using
 multi-processing with \code{\link[foreach:foreach]{foreach::foreach()}}. If you install and load or attach (see
-\code{\link[base:library]{base::library()}} or \code{\link[base:ns-load]{base::loadNamespace()}}) the \pkg{bigmemory} package, the function will
+\code{\link[base:library]{base::library()}} or \code{\link[base:loadNamespace]{base::loadNamespace()}}) the \pkg{bigmemory} package, the function will
 take advantage of said package when all of the following conditions are met, reducing the
 overhead of data copying across processes:
 \itemize{
 \item \code{control$symmetric} is \code{TRUE}
 \item \code{centroids} is \code{NULL}
 \item \code{pairwise} is \code{FALSE} or \code{NULL}
-\item The distance was registered in \link[proxy:registry]{proxy::pr_DB} with \code{loop = TRUE}
+\item The distance was registered in \link[proxy:pr_DB]{proxy::pr_DB} with \code{loop = TRUE}
 \item A parallel backend with more than 1 worker has been registered with \pkg{foreach}
 }
 

@@ -13,9 +13,9 @@
 \S4method{[}{DistmatLowerTriangular,ANY,ANY,ANY}(x, i, j, ..., drop = TRUE)
 }
 \arguments{
-\item{object}{A \linkS4class{DistmatLowerTriangular} object.}
+\item{object}{A \link[=DistmatLowerTriangular-class]{DistmatLowerTriangular} object.}
 
-\item{x}{A \linkS4class{DistmatLowerTriangular} object.}
+\item{x}{A \link[=DistmatLowerTriangular-class]{DistmatLowerTriangular} object.}
 
 \item{i}{Row indices.}
 
@@ -24,6 +24,6 @@
 \item{...}{Ignored.}
 }
 \description{
-Generics with methods for \linkS4class{DistmatLowerTriangular}.
+Generics with methods for \link[=DistmatLowerTriangular-class]{DistmatLowerTriangular}.
 }
 \keyword{internal}

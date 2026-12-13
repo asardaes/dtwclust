@@ -7,7 +7,7 @@
 \title{Sparse distance matrix}
 \description{
 Reference class that is used internally for PAM centroids when \code{pam.precompute = FALSE} and
-\code{pam.sparse = TRUE}. It allows for mutable state. It contains \linkS4class{Distmat}.
+\code{pam.sparse = TRUE}. It allows for mutable state. It contains \link[=Distmat-class]{Distmat}.
 }
 \section{Fields}{
 

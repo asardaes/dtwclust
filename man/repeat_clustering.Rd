@@ -17,10 +17,10 @@ from the \code{clusterings}' \code{results}' data frames.}
 \item{...}{More arguments for \code{\link[=tsclust]{tsclust()}} (e.g. \code{trace}).}
 }
 \value{
-A \linkS4class{TSClusters} object.
+A \link[=TSClusters-class]{TSClusters} object.
 }
 \description{
-Repeat a clustering made with \code{\link[=compare_clusterings]{compare_clusterings()}} in order to obtain the \linkS4class{TSClusters}
+Repeat a clustering made with \code{\link[=compare_clusterings]{compare_clusterings()}} in order to obtain the \link[=TSClusters-class]{TSClusters}
 object.
 }
 \details{

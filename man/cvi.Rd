@@ -93,7 +93,7 @@ Lin (2013) are used here.
 \section{External CVIs}{
 
 \itemize{
-\item Crisp partitions (the first 4 are calculated via \code{\link[flexclust:randIndex]{flexclust::comPart()}})
+\item Crisp partitions (the first 4 are calculated via \code{\link[flexclust:comPart]{flexclust::comPart()}})
 \itemize{
 \item \code{"RI"}: Rand Index (to be maximized).
 \item \code{"ARI"}: Adjusted Rand Index (to be maximized).
@@ -153,7 +153,7 @@ minimized).
 \itemize{
 \item \code{"valid"}: Returns all valid indices depending on the type of \code{a} and whether \code{b} was
 provided or not.
-\item \code{"internal"}: Returns all internal CVIs. Only supported for \linkS4class{TSClusters} objects.
+\item \code{"internal"}: Returns all internal CVIs. Only supported for \link[=TSClusters-class]{TSClusters} objects.
 \item \code{"external"}: Returns all external CVIs. Requires \code{b} to be provided.
 }
 }

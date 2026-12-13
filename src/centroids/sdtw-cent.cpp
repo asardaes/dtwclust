@@ -1,11 +1,10 @@
-#include "R-gateways.h"
-
 #include <algorithm> // std::fill
 #include <math.h> // exp
 #include <utility> // std::move
 
 #include <RcppArmadillo.h>
 #include <RcppParallel.h>
+#include "R-gateways.h"
 
 #include "../distances/calculators.h"
 #include "../distances/details.h" // sdtw

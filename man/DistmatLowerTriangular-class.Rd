@@ -7,7 +7,7 @@
 \title{Distance matrix's lower triangular}
 \description{
 Reference class that is used internally for PAM centroids when \code{pam.precompute = TRUE} and
-\code{pam.sparse = FALSE}. It contains \linkS4class{Distmat}.
+\code{pam.sparse = FALSE}. It contains \link[=Distmat-class]{Distmat}.
 }
 \details{
 If you wish to, you can use this class to access \code{dist} elements with \code{[} as if it were a normal

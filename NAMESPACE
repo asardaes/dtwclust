@@ -68,89 +68,115 @@ exportMethods(show)
 exportMethods(update)
 import(foreach)
 importClassesFrom(Matrix,sparseMatrix)
-importFrom(Matrix,forceSymmetric)
-importFrom(Matrix,rowSums)
-importFrom(Matrix,sparseMatrix)
+importFrom(Matrix,
+  forceSymmetric,
+  rowSums,
+  sparseMatrix
+)
 importFrom(RSpectra,eigs_sym)
 importFrom(Rcpp,evalCpp)
-importFrom(RcppParallel,RcppParallelLibs)
-importFrom(RcppParallel,defaultNumThreads)
-importFrom(clue,as.cl_class_ids)
-importFrom(clue,as.cl_membership)
-importFrom(clue,cl_class_ids)
-importFrom(clue,cl_membership)
-importFrom(clue,is.cl_dendrogram)
-importFrom(clue,is.cl_hard_partition)
-importFrom(clue,is.cl_hierarchy)
-importFrom(clue,is.cl_partition)
-importFrom(clue,n_of_classes)
-importFrom(clue,n_of_objects)
+importFrom(RcppParallel,
+  RcppParallelLibs,
+  defaultNumThreads
+)
+importFrom(clue,
+  as.cl_class_ids,
+  as.cl_membership,
+  cl_class_ids,
+  cl_membership,
+  is.cl_dendrogram,
+  is.cl_hard_partition,
+  is.cl_hierarchy,
+  is.cl_partition,
+  n_of_classes,
+  n_of_objects
+)
 importFrom(cluster,silhouette)
-importFrom(dplyr,anti_join)
-importFrom(dplyr,bind_cols)
-importFrom(dplyr,bind_rows)
-importFrom(dplyr,inner_join)
-importFrom(dplyr,sample_n)
-importFrom(dtw,dtw)
-importFrom(dtw,symmetric1)
-importFrom(dtw,symmetric2)
+importFrom(dplyr,
+  anti_join,
+  bind_cols,
+  bind_rows,
+  inner_join,
+  sample_n
+)
+importFrom(dtw,
+  dtw,
+  symmetric1,
+  symmetric2
+)
 importFrom(flexclust,comPart)
-importFrom(ggplot2,aes)
-importFrom(ggplot2,facet_wrap)
-importFrom(ggplot2,geom_line)
-importFrom(ggplot2,geom_vline)
-importFrom(ggplot2,ggplot)
-importFrom(ggplot2,guides)
-importFrom(ggplot2,labs)
-importFrom(ggplot2,theme_bw)
+importFrom(ggplot2,
+  aes,
+  facet_wrap,
+  geom_line,
+  geom_vline,
+  ggplot,
+  guides,
+  labs,
+  theme_bw
+)
 importFrom(ggrepel,geom_label_repel)
 importFrom(graphics,plot)
-importFrom(methods,S3Part)
-importFrom(methods,as)
-importFrom(methods,callNextMethod)
-importFrom(methods,initialize)
-importFrom(methods,is)
-importFrom(methods,new)
-importFrom(methods,setClass)
-importFrom(methods,setGeneric)
-importFrom(methods,setMethod)
-importFrom(methods,setOldClass)
-importFrom(methods,setRefClass)
-importFrom(methods,show)
-importFrom(methods,signature)
-importFrom(methods,slot)
-importFrom(parallel,nextRNGStream)
-importFrom(parallel,splitIndices)
-importFrom(proxy,dist)
-importFrom(proxy,pr_DB)
+importFrom(methods,
+  S3Part,
+  as,
+  callNextMethod,
+  initialize,
+  is,
+  new,
+  setClass,
+  setGeneric,
+  setMethod,
+  setOldClass,
+  setRefClass,
+  show,
+  signature,
+  slot
+)
+importFrom(parallel,
+  nextRNGStream,
+  splitIndices
+)
+importFrom(proxy,
+  dist,
+  pr_DB
+)
 importFrom(reshape2,melt)
-importFrom(rlang,"!!!")
-importFrom(rlang,.data)
-importFrom(rlang,as_environment)
-importFrom(rlang,as_string)
-importFrom(rlang,enexpr)
-importFrom(rlang,enexprs)
-importFrom(rlang,env_bind)
-importFrom(rlang,exprs)
-importFrom(rlang,is_call)
-importFrom(rlang,list2)
-importFrom(rlang,syms)
-importFrom(shiny,runApp)
-importFrom(shiny,shinyApp)
+importFrom(rlang,
+  "!!!",
+  .data,
+  as_environment,
+  as_string,
+  enexpr,
+  enexprs,
+  env_bind,
+  exprs,
+  is_call,
+  list2,
+  syms
+)
+importFrom(shiny,
+  runApp,
+  shinyApp
+)
 importFrom(shinyjs,useShinyjs)
-importFrom(stats,approx)
-importFrom(stats,as.dist)
-importFrom(stats,as.hclust)
-importFrom(stats,convolve)
-importFrom(stats,cutree)
-importFrom(stats,fft)
-importFrom(stats,hclust)
-importFrom(stats,median)
-importFrom(stats,nextn)
-importFrom(stats,optim)
-importFrom(stats,predict)
-importFrom(stats,runif)
-importFrom(stats,update)
-importFrom(utils,head)
-importFrom(utils,packageVersion)
+importFrom(stats,
+  approx,
+  as.dist,
+  as.hclust,
+  convolve,
+  cutree,
+  fft,
+  hclust,
+  median,
+  nextn,
+  optim,
+  predict,
+  runif,
+  update
+)
+importFrom(utils,
+  head,
+  packageVersion
+)
 useDynLib(dtwclust, .registration = TRUE)

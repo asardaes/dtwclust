@@ -58,9 +58,9 @@ resulting in \code{10(2) + 1 = 21} observations falling within the window.
 \section{Proxy version}{
 
 
-The version registered with \code{\link[proxy:dist]{proxy::dist()}} is custom (\code{loop = FALSE} in \link[proxy:registry]{proxy::pr_DB}).
+The version registered with \code{\link[proxy:dist]{proxy::dist()}} is custom (\code{loop = FALSE} in \link[proxy:pr_DB]{proxy::pr_DB}).
 The custom function handles multi-threaded parallelization directly with \link[RcppParallel:RcppParallel-package]{RcppParallel}.
-It uses all available threads by default (see \code{\link[RcppParallel:setThreadOptions]{RcppParallel::defaultNumThreads()}}),
+It uses all available threads by default (see \code{\link[RcppParallel:defaultNumThreads]{RcppParallel::defaultNumThreads()}}),
 but this can be changed by the user with \code{\link[RcppParallel:setThreadOptions]{RcppParallel::setThreadOptions()}}.
 
 An exception to the above is when it is called within a \code{\link[foreach:foreach]{foreach}} parallel loop \strong{made by dtwclust}.

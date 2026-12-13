@@ -45,7 +45,7 @@ Soft-DTW centroid function as proposed in Cuturi and Blondel (2017).
 }
 \details{
 This function can delegate the optimization to the \pkg{nloptr} package. For that to happen, you
-must load it with either \code{\link[base:library]{base::library()}} or \code{\link[base:ns-load]{base::loadNamespace()}}. If the aforementioned is
+must load it with either \code{\link[base:library]{base::library()}} or \code{\link[base:loadNamespace]{base::loadNamespace()}}. If the aforementioned is
 not fulfilled, the function will delegate to \code{\link[stats:optim]{stats::optim()}}.
 }
 \section{Parallel Computing}{
@@ -54,7 +54,7 @@ Please note that running tasks in parallel does \strong{not} guarantee faster co
 The overhead introduced is sometimes too large, and it's better to run tasks sequentially.
 
 This function uses the \link[RcppParallel:RcppParallel-package]{RcppParallel} package for parallelization.
-It uses all available threads by default (see \code{\link[RcppParallel:setThreadOptions]{RcppParallel::defaultNumThreads()}}),
+It uses all available threads by default (see \code{\link[RcppParallel:defaultNumThreads]{RcppParallel::defaultNumThreads()}}),
 but this can be changed by the user with \code{\link[RcppParallel:setThreadOptions]{RcppParallel::setThreadOptions()}}.
 
 An exception to the above is when it is called within a \code{\link[foreach:foreach]{foreach}} parallel loop \strong{made by dtwclust}.

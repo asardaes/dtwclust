@@ -78,7 +78,7 @@ equal length.
 Parallelization is supported in the following way:
 \itemize{
 \item For multiple \code{dc} values, multi-processing with \code{\link[foreach:foreach]{foreach::foreach()}}.
-\item The internal distance calculations use multi-threading with \link[RcppParallel:RcppParallel-package]{RcppParallel::RcppParallel}.
+\item The internal distance calculations use multi-threading with \link[RcppParallel:RcppParallel]{RcppParallel::RcppParallel}.
 }
 
 The windowing constraint uses a centered window.
@@ -92,7 +92,7 @@ Please note that running tasks in parallel does \strong{not} guarantee faster co
 The overhead introduced is sometimes too large, and it's better to run tasks sequentially.
 
 This function uses the \link[RcppParallel:RcppParallel-package]{RcppParallel} package for parallelization.
-It uses all available threads by default (see \code{\link[RcppParallel:setThreadOptions]{RcppParallel::defaultNumThreads()}}),
+It uses all available threads by default (see \code{\link[RcppParallel:defaultNumThreads]{RcppParallel::defaultNumThreads()}}),
 but this can be changed by the user with \code{\link[RcppParallel:setThreadOptions]{RcppParallel::setThreadOptions()}}.
 
 An exception to the above is when it is called within a \code{\link[foreach:foreach]{foreach}} parallel loop \strong{made by dtwclust}.

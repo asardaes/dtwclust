@@ -1,10 +1,9 @@
-#include "R-gateways.h"
-
 #include <cmath> // std::round
 #include <unordered_set>
 #include <vector>
 
 #include <Rcpp.h>
+#include "R-gateways.h"
 
 #include "UndirectedGraph.h"
 #include "utils.h"

@@ -77,9 +77,9 @@ a too small \code{window.size} or a very large length difference between the ser
 \section{Proxy version}{
 
 
-The version registered with \code{\link[proxy:dist]{proxy::dist()}} is custom (\code{loop = FALSE} in \link[proxy:registry]{proxy::pr_DB}).
+The version registered with \code{\link[proxy:dist]{proxy::dist()}} is custom (\code{loop = FALSE} in \link[proxy:pr_DB]{proxy::pr_DB}).
 The custom function handles multi-threaded parallelization directly with \link[RcppParallel:RcppParallel-package]{RcppParallel}.
-It uses all available threads by default (see \code{\link[RcppParallel:setThreadOptions]{RcppParallel::defaultNumThreads()}}),
+It uses all available threads by default (see \code{\link[RcppParallel:defaultNumThreads]{RcppParallel::defaultNumThreads()}}),
 but this can be changed by the user with \code{\link[RcppParallel:setThreadOptions]{RcppParallel::setThreadOptions()}}.
 
 An exception to the above is when it is called within a \code{\link[foreach:foreach]{foreach}} parallel loop \strong{made by dtwclust}.
@@ -90,7 +90,7 @@ See the parallelization vignette for more information - \code{browseVignettes("d
 It also includes symmetric optimizations to calculate only half a distance matrix when appropriate---only one list of series should be provided in \code{x}.
 Starting with version 6.0.0, this optimization means that the function returns an array with the lower triangular values of the distance matrix,
 similar to what \code{\link[stats:dist]{stats::dist()}} does;
-see \linkS4class{DistmatLowerTriangular} for a helper to access elements as it if were a normal matrix.
+see \link[=DistmatLowerTriangular-class]{DistmatLowerTriangular} for a helper to access elements as it if were a normal matrix.
 If you want to avoid this optimization, call \link[proxy:dist]{proxy::dist} by giving the same list of series in both \code{x} and \code{y}.
 
 In order for symmetry to apply here, the following must be true: no window constraint is used

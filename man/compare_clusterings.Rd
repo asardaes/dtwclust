@@ -135,7 +135,7 @@ fuzzy and/or tadpole results via:
 
 Otherwise, \code{score.clus} should be a list of functions with the same names as the list above, so
 that \code{score.clus$partitional} is used to score \code{list_of_lists$partitional} and so on (via
-\code{\link[base:funprog]{base::Map()}}).
+\code{\link[base:Map]{base::Map()}}).
 
 Therefore, the scores returned shall always be a list of lists with first-level names as above.
 }
@@ -143,7 +143,7 @@ Therefore, the scores returned shall always be a list of lists with first-level 
 \section{Picking}{
 
 
-If \code{return.objects} is \code{TRUE}, the results' data frames and the list of \linkS4class{TSClusters}
+If \code{return.objects} is \code{TRUE}, the results' data frames and the list of \link[=TSClusters-class]{TSClusters}
 objects are given to \code{pick.clus} as first and second arguments respectively, followed by \code{...}.
 Otherwise, \code{pick.clus} will receive only the data frames and the contents of \code{...} (since the
 objects will not be returned by the preceding step).
