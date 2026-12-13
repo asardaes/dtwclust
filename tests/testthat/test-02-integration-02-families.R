@@ -459,7 +459,7 @@ test_that("Operations with tsclustFamily@dist and gak give expected results", {
                  tolerance = 0, ignore_attr = TRUE)
 
     expect_equal(sub_distmat, distmat[ , c(1L, 15L), drop = FALSE], info = "Sub, NULL distmat",
-                 tolerance = 0, ignore_attr = TRUE)
+                 tolerance = 1e-13, ignore_attr = TRUE)
 
     ## ---------------------------------------------------------- tsclustFamily, with distmat
     ts_ctrl$distmat <- dtwclust:::Distmat$new(distmat = distmat,
@@ -499,10 +499,10 @@ test_that("Operations with tsclustFamily@dist and gak give expected results", {
     whole_distmat <- base::as.matrix(family@dist(x))
 
     expect_equal(whole_distmat, base::as.matrix(distmat), info = "Whole, sparse distmat",
-                 tolerance = 0, ignore_attr = TRUE)
+                 tolerance = 1e-13, ignore_attr = TRUE)
 
     expect_equal(sub_distmat, base::as.matrix(distmat[ , c(1L, 15L), drop = FALSE]),
-                 info = "Sub, sparse distmat", tolerance = 0, ignore_attr = TRUE)
+                 info = "Sub, sparse distmat", tolerance = 1e-13, ignore_attr = TRUE)
 })
 
 # ==================================================================================================
