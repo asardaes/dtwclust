@@ -1,6 +1,7 @@
 ## Update to version 6.0.1
 * Fix in shiny app
 * Fix in tests
+* Constrain parallelism in vignette
 
 ## Test environments
 * Local GNU/Linux, R release

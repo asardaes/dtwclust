@@ -17,6 +17,7 @@ opts_chunk$set(fig.width = 8, fig.asp = 0.5625,
 opts_knit$set(self.contained = TRUE)
 
 suppressWarnings(RNGversion("3.5.0"))
+RcppParallel::setThreadOptions(2L)
 @
 
 \documentclass[article,shortnames,nojss,noheadings]{jss}
